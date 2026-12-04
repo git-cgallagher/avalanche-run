@@ -23,7 +23,10 @@ Developer ID signing and notarization would remove that step and need a $99/yr A
 ## Repo baseline
 Public repo with the `~/Code/AGENTS.md` new-public-repo baseline: secret scanning and push protection, Dependabot alerts and
 security updates, private vulnerability reporting (`SECURITY.md`), SHA-pinned actions with Dependabot, and the
-"main protection" ruleset requiring the `build` check. CI and release run on `macos-15`.
+"main protection" ruleset requiring the `build` check. CI and release run on `macos-15`. Every job has a
+`timeout-minutes` of about three times its slowest green run, and never under 10: both jobs are at 10 (the slowest green
+runs took 64 s and 55 s), so a hung build stops there instead of at GitHub's 6-hour default. If builds get much slower,
+raise the limit with them.
 
 ## Verifying visually
 The agent shell has no screen-recording permission (`screencapture` fails), so the app can screenshot itself:

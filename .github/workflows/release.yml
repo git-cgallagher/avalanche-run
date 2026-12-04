@@ -12,6 +12,7 @@ permissions:
 jobs:
   release:
     runs-on: macos-15
+    timeout-minutes: 10  # the v0.3.0 release took 55 s
     permissions:
       contents: write  # create the release and upload the DMG
     steps:

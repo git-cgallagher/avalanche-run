@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- CI and release jobs have a 10-minute time limit (`timeout-minutes`) instead of GitHub's 6-hour default; the slowest so far took about a minute. The game is unchanged.
+
 ## 0.3.0 — 2026-10-27
 - Prize boxes every 120–220 m: freeze the avalanche for 4 s or push it back 50 m.
 - Configurable game speed (Chill/Normal/Fast/Turbo) via G or the Game menu (⌘1–⌘4); simulation substeps at 60 Hz.
